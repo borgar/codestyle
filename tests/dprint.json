@@ -1,4 +1,10 @@
 {
   "extends": "../dprint.json",
-  "includes": ["fixtures/**/*.json", "fixtures/**/*.jsonc", "fixtures/**/*.ts"]
+  "includes": [
+    "fixtures/**/*.json",
+    "fixtures/**/*.jsonc",
+    "fixtures/**/*.ts",
+    "fixtures/**/*.tsx",
+    "fixtures/**/*.cjs"
+  ]
 }

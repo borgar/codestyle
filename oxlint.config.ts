@@ -2,6 +2,9 @@ import { defineConfig } from 'oxlint';
 import { lintRules } from './src/lintRules.ts';
 
 export default defineConfig({
+  ignorePatterns: [
+    'tests/fixtures/**',
+  ],
   plugins: [
     'typescript',
     'eslint',
