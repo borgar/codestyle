@@ -1,6 +1,5 @@
 {
   "extends": [
     "./dprint/typescript.json"
-    // "./dprint/json.json"
   ]
 }
