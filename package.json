@@ -1,6 +1,6 @@
 {
   "name": "@borgar/codestyle",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Shared code style: dprint config, formatter plugins, and a compact JSON printer.",
   "license": "MIT",
   "author": "Borgar Þorsteinsson",
