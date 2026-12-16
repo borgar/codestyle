@@ -27,7 +27,7 @@ Create a `dprint.json` in your project that extends the shared config:
 
 You may then want to override settings:
 
-```json
+```jsonc
 {
   "extends": "./node_modules/@borgar/codestyle/dprint.json",
   "includes": [ "src/**/*.ts" ],
