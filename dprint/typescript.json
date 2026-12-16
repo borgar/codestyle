@@ -1,0 +1,41 @@
+{
+  "extends": "./base.json",
+  "typescript": {
+    "arguments.preferHanging": "always",
+    "arrayExpression.spaceAround": true,
+    "arrayPattern.spaceAround": true,
+    "arrowFunction.singleLineBody": "maintain",
+    "arrowFunction.useParentheses": "preferNone",
+    "bracePosition": "sameLine",
+    "conditionalExpression.operatorPosition": "nextLine",
+    "conditionalExpression.useNestedIndentation": true,
+    "constructor.spaceBeforeParentheses": true,
+    "exportDeclaration.sortNamedExports": "maintain",
+    "functionDeclaration.spaceBeforeParentheses": true,
+    "functionExpression.spaceBeforeParentheses": true,
+    "getAccessor.spaceBeforeParentheses": true,
+    "importDeclaration.sortNamedImports": "maintain",
+    "memberExpression.linePerExpression": false,
+    "method.spaceBeforeParentheses": true,
+    "module.sortExportDeclarations": "maintain",
+    "module.sortImportDeclarations": "maintain",
+    "nextControlFlowPosition": "nextLine",
+    "operatorPosition": "sameLine",
+    "preferSingleLine": false,
+    "quoteProps": "consistent",
+    "quoteStyle": "preferSingle",
+    "semicolons": "always",
+    "setAccessor.spaceBeforeParentheses": true,
+    "singleBodyPosition": "nextLine",
+    "spaceSurroundingProperties": true,
+    "trailingCommas": "onlyMultiLine",
+    "tupleType.spaceAround": true,
+    "typeLiteral.separatorKind.multiLine": "semiColon",
+    "typeLiteral.separatorKind.singleLine": "comma",
+    "unionAndIntersectionType.operatorPosition": "sameLine",
+    "useBraces": "maintain"
+  },
+  "plugins": [
+    "https://plugins.dprint.dev/typescript-0.104.1.wasm"
+  ]
+}

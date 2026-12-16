@@ -1,0 +1,8 @@
+{
+  "typescript": {
+    "trailingCommas": "never"
+  },
+  "plugins": [
+    "https://plugins.dprint.dev/typescript-0.104.1.wasm"
+  ]
+}

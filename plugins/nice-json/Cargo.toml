@@ -1,0 +1,22 @@
+[package]
+name = "dprint-plugin-nice-json"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "dprint plugin that formats JSON compactly, collapsing short flat arrays and objects onto one line."
+
+[lib]
+crate-type = ["lib", "cdylib"]
+
+[dependencies]
+dprint-core = { version = "0.80.9", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+dprint-core = { version = "0.80.9", default-features = false, features = ["wasm"] }
+
+[profile.release]
+opt-level = "s"
+lto = true

@@ -1,0 +1,47 @@
+{
+  "name": "@borgar/codestyle",
+  "version": "0.1.0",
+  "description": "Shared code style: dprint config, formatter plugins, and a compact JSON printer.",
+  "license": "MIT",
+  "author": "Borgar Þorsteinsson",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/borgar/codestyle.git"
+  },
+  "type": "module",
+  "files": [
+    "dist",
+    "dprint.json",
+    "dprint/*.json",
+    "plugins/*.wasm"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./dprint.json": "./dprint.json",
+    "./dprint/*.json": "./dprint/*.json",
+    "./plugins/nice-json.wasm": "./plugins/nice-json.wasm"
+  },
+  "scripts": {
+    "build": "tsc",
+    "build:plugin": "cargo build --release --target wasm32-unknown-unknown --manifest-path plugins/nice-json/Cargo.toml && cp plugins/nice-json/target/wasm32-unknown-unknown/release/dprint_plugin_nice_json.wasm plugins/nice-json.wasm",
+    "test": "vitest run && cargo test --manifest-path plugins/nice-json/Cargo.toml && dprint check --config tests/dprint.json",
+    "prepublishOnly": "npm run build && npm run build:plugin && npm test"
+  },
+  "devDependencies": {
+    "dprint": "0.67.1",
+    "oxlint": "~1.98.0",
+    "typescript": "~7.0.2",
+    "vitest": "~5.1.2"
+  },
+  "peerDependencies": {
+    "oxlint": "^1.97.0"
+  },
+  "peerDependenciesMeta": {
+    "oxlint": {
+      "optional": true
+    }
+  }
+}

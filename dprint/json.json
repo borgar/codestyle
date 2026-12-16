@@ -1,0 +1,7 @@
+{
+  "extends": "./base.json",
+  "niceJson": { "collapseWidth": 50 },
+  "plugins": [
+    "../plugins/nice-json.wasm"
+  ]
+}

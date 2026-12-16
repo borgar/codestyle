@@ -1,0 +1,11 @@
+// Compiler settings
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext", // module system
+    "strict": true,
+    // Emit settings
+    "outDir": "dist"
+  },
+  "include": [ "src" ]
+}

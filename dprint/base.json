@@ -1,0 +1,11 @@
+{
+  "lineWidth": 120,
+  "indentWidth": 2,
+  "useTabs": false,
+  "newLineKind": "lf",
+  "excludes": [
+    "**/node_modules",
+    "**/dist",
+    "**/package-lock.json"
+  ]
+}
